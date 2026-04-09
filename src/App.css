@@ -46,6 +46,9 @@ body, html, #root {
   width: 100%;
 
   box-sizing: border-box;
+  position: sticky; /* Keeps it at the top while scrolling */
+  top: 0;
+  z-index: 1000;
 
  
 
@@ -309,4 +312,37 @@ a:hover {
 @media (max-width: 768px) {
   .profile-header { flex-direction: column; text-align: center; }
   .intro-text { text-align: center; }
+}
+
+
+/* logo */
+/* Logo Styling */
+.logo {
+  color: #ffffff !important; /* Main name in white */
+  font-weight: 800;
+  font-size: 26px;
+  text-decoration: none;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  margin-right: auto; /* Pushes the menu links to the right */
+  transition: 0.3s;
+}
+
+.logo-icon {
+  background-color: #ff9800; /* Gold background for the 'N' */
+  color: #000; /* Black letter */
+  padding: 0px 8px;
+  border-radius: 4px;
+  margin-right: 8px;
+  font-family: 'Courier New', Courier, monospace; /* Makes it look like code */
+}
+
+.logo:hover {
+  transform: scale(1.05);
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.logo:hover .logo-icon {
+  background-color: #00d8ff; /* Turns React Blue on hover */
 }
